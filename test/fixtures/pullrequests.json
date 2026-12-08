@@ -1,0 +1,5 @@
+{
+  "values": [
+    { "id": 42, "title": "Filtro por status na API", "state": "OPEN", "author": { "display_name": "Fulano Dev" }, "source": { "branch": { "name": "feature/filtro-status" } }, "destination": { "branch": { "name": "dev" } }, "created_on": "2026-12-05T10:00:00.000000+00:00", "updated_on": "2026-12-08T14:30:00.000000+00:00", "comment_count": 3, "links": { "html": { "href": "https://bitbucket.org/southti/exemplo/pull-requests/42" } } }
+  ]
+}

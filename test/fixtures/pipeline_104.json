@@ -1,0 +1,11 @@
+{
+  "uuid": "{a1b2c3d4-0000-0000-0000-000000000104}",
+  "build_number": 104,
+  "creator": { "display_name": "Ciclana Ops" },
+  "trigger": { "name": "MANUAL" },
+  "target": { "ref_type": "branch", "ref_name": "dev", "commit": { "hash": "1234567890abcdef1234567890abcdef12345678" } },
+  "state": { "name": "COMPLETED", "result": { "name": "FAILED" } },
+  "created_on": "2026-12-08T15:10:00.000Z",
+  "completed_on": "2026-12-08T15:14:05.000Z",
+  "duration_in_seconds": 245
+}

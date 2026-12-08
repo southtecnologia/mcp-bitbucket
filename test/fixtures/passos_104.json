@@ -1,0 +1,8 @@
+{
+  "page": 1, "pagelen": 100, "size": 3,
+  "values": [
+    { "uuid": "{5e1a0000-0000-0000-0000-000000000001}", "name": "Build e testes", "state": { "name": "COMPLETED", "result": { "name": "SUCCESSFUL" } }, "started_on": "2026-12-08T15:10:10.000Z", "completed_on": "2026-12-08T15:12:10.000Z", "duration_in_seconds": 120 },
+    { "uuid": "{5e1a0000-0000-0000-0000-000000000002}", "name": "Deploy homologação", "state": { "name": "COMPLETED", "result": { "name": "FAILED" } }, "started_on": "2026-12-08T15:12:15.000Z", "completed_on": "2026-12-08T15:14:00.000Z" },
+    { "uuid": "{5e1a0000-0000-0000-0000-000000000003}", "name": "Notificar", "state": { "name": "COMPLETED", "result": { "name": "NOT_RUN" } } }
+  ]
+}

@@ -1,0 +1,6 @@
+[32m+ npm ci[0m
+added 300 packages
+linha 3
+linha 4
+ERRO: deploy falhou: conexão recusada
+

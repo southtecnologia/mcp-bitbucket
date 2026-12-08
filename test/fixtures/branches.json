@@ -1,0 +1,6 @@
+{
+  "values": [
+    { "name": "dev", "target": { "hash": "1234567890abcdef1234567890abcdef12345678", "date": "2026-12-08T15:00:00+00:00", "message": "Corrige filtro de status\n\nDetalhes longos", "author": { "raw": "Ciclana Ops <ciclana@example.com>", "user": { "display_name": "Ciclana Ops" } } } },
+    { "name": "main", "target": { "hash": "9f8e7d6c5b4a39281706f5e4d3c2b1a098765432", "date": "2026-12-08T16:59:00+00:00", "message": "Merge dev", "author": { "raw": "Bot Sem Conta <bot@example.com>" } } }
+  ]
+}

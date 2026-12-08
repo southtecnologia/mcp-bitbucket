@@ -1,0 +1,46 @@
+{
+  "page": 1, "pagelen": 4, "size": 4,
+  "values": [
+    {
+      "uuid": "{a1b2c3d4-0000-0000-0000-000000000105}",
+      "build_number": 105,
+      "creator": { "display_name": "Fulano Dev", "nickname": "fulano" },
+      "trigger": { "name": "PUSH", "type": "pipeline_trigger_push" },
+      "target": { "type": "pipeline_ref_target", "ref_type": "branch", "ref_name": "main", "commit": { "hash": "9f8e7d6c5b4a39281706f5e4d3c2b1a098765432", "type": "commit" }, "selector": { "type": "branches", "pattern": "main" } },
+      "state": { "name": "IN_PROGRESS", "type": "pipeline_state_in_progress", "stage": { "name": "RUNNING", "type": "pipeline_state_in_progress_running" } },
+      "created_on": "2026-12-08T17:00:00.000Z",
+      "build_seconds_used": 0
+    },
+    {
+      "uuid": "{a1b2c3d4-0000-0000-0000-000000000104}",
+      "build_number": 104,
+      "creator": { "display_name": "Ciclana Ops" },
+      "trigger": { "name": "MANUAL" },
+      "target": { "ref_type": "branch", "ref_name": "dev", "commit": { "hash": "1234567890abcdef1234567890abcdef12345678" } },
+      "state": { "name": "COMPLETED", "type": "pipeline_state_completed", "result": { "name": "FAILED", "type": "pipeline_state_completed_failed" } },
+      "created_on": "2026-12-08T15:10:00.000Z",
+      "completed_on": "2026-12-08T15:14:05.000Z",
+      "duration_in_seconds": 245
+    },
+    {
+      "uuid": "{a1b2c3d4-0000-0000-0000-000000000103}",
+      "build_number": 103,
+      "trigger": { "name": "SCHEDULE" },
+      "target": { "ref_type": "branch", "ref_name": "master", "commit": { "hash": "abcdef1234567890abcdef1234567890abcdef12" } },
+      "state": { "name": "COMPLETED", "result": { "name": "SUCCESSFUL" } },
+      "created_on": "2026-12-07T03:00:00.000Z",
+      "completed_on": "2026-12-07T04:02:30.000Z",
+      "duration_in_seconds": 3750
+    },
+    {
+      "uuid": "{a1b2c3d4-0000-0000-0000-000000000102}",
+      "build_number": 102,
+      "creator": { "display_name": "Fulano Dev" },
+      "trigger": { "name": "PUSH" },
+      "target": { "type": "pipeline_pullrequest_target", "source": "feature/x", "destination": "dev", "commit": { "hash": "fedcba0987654321fedcba0987654321fedcba09" } },
+      "state": { "name": "IN_PROGRESS", "stage": { "name": "PAUSED" } },
+      "created_on": "2026-12-06T12:00:00.000Z",
+      "duration_in_seconds": 30
+    }
+  ]
+}

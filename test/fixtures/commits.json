@@ -1,0 +1,6 @@
+{
+  "values": [
+    { "hash": "9f8e7d6c5b4a39281706f5e4d3c2b1a098765432", "date": "2026-12-08T16:59:00+00:00", "message": "Merge dev\n", "author": { "raw": "Fulano Dev <fulano@example.com>", "user": { "display_name": "Fulano Dev" } } },
+    { "hash": "1234567890abcdef1234567890abcdef12345678", "date": "2026-12-08T15:00:00+00:00", "message": "Corrige filtro de status", "author": { "raw": "Ciclana Ops <ciclana@example.com>" } }
+  ]
+}
